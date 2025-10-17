@@ -1,0 +1,41 @@
+:root{
+  --azul:#356b8c;--verde:#2f7a63;--claro:#a3d8f4;--fondo:#f7f9fa;--blanco:#fff;
+}
+body{font-family:Arial,sans-serif;margin:0;background:var(--fondo);color:#333;}
+header{
+  background:url('https://cdn.shopify.com/s/files/1/1171/8456/files/Green_utopia_600x600.webp?v=1706202619')center/cover;
+  text-align:center;color:#fff;padding:2rem 1rem;text-shadow:1px 1px 3px #000;
+}
+header img{width:100px;border-radius:50%;}
+nav{
+  display:flex;justify-content:center;gap:.5rem;background:var(--blanco);
+  box-shadow:0 2px 5px rgba(0,0,0,.1);padding:.5rem;position:sticky;top:0;z-index:10;
+}
+nav a{color:var(--azul);text-decoration:none;font-weight:bold;padding:.4rem .8rem;border-radius:5px;}
+nav a:hover{background:var(--claro);}
+section{max-width:900px;margin:auto;padding:2rem 1rem;}
+h2{text-align:center;color:var(--azul);}
+.card{
+  background:var(--blanco);padding:1rem;border-radius:10px;margin:1rem 0;
+  box-shadow:0 2px 6px rgba(0,0,0,.05);
+}
+button,.btn{
+  background:var(--claro);color:var(--azul);border:none;padding:.6rem 1rem;
+  border-radius:6px;cursor:pointer;font-weight:bold;text-decoration:none;
+  display:inline-block;margin-top:.5rem;
+}
+button:hover,.btn:hover{background:#b8e0d2;}
+.oculto{display:none;margin-top:.8rem;background:#eef7f8;padding:.8rem;border-radius:6px;}
+.mostrar{display:block;}
+.donar{text-align:center;margin-top:2rem;}
+form{
+  display:flex;flex-direction:column;gap:.8rem;margin-top:1rem;
+}
+input,textarea{
+  padding:.7rem;border:1px solid #ccc;border-radius:6px;font-family:inherit;
+}
+footer{
+  background:var(--claro);text-align:center;padding:1rem;font-size:.9rem;
+}
+img{width:100%;border-radius:8px;margin-top:.5rem;}
+html{scroll-behavior:smooth;}

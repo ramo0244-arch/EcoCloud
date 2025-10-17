@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCloud - Sostenibilidad Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="https://i.pinimg.com/736x/c2/d1/6e/c2d16ebf715e41d5fed4acf754183631.jpg" alt="Logo EcoCloud">
+    <h1>EcoCloud</h1>
+    <p>Impulsando la sostenibilidad digital para cuidar la biosfera</p>
+  </header>
+
+  <nav>
+    <a href="#que-es">Qué es</a>
+    <a href="#impacto">Impacto</a>
+    <a href="#voluntariado">Voluntariado</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="que-es">
+    <h2>¿Qué es EcoCloud?</h2>
+    <div class="card">
+      <p>Recolectamos y reutilizamos componentes informáticos para reducir el impacto ambiental.</p>
+      <button>Leer más</button>
+      <div class="oculto">Reciclar dispositivos evita la extracción de minerales y reduce la contaminación.</div>
+    </div>
+  </section>
+
+  <section id="impacto">
+    <h2>Impacto Ambiental</h2>
+    <div class="card">
+      <p>Gracias a donaciones y voluntarios evitamos toneladas de residuos tecnológicos.</p>
+      <button>Ver detalles</button>
+      <div class="oculto">
+        <p>Objetivo: recolectar <b>15 toneladas</b> de componentes en Europa para 2026.</p>
+        <img src="https://i.pinimg.com/736x/2c/cf/98/2ccf98edc6d807cb3b45cf899d4679a6.jpg" alt="Impacto ecológico">
+      </div>
+    </div>
+  </section>
+
+  <section id="voluntariado">
+    <h2>Voluntariado</h2>
+    <div class="card">
+      <p>Únete a talleres y campañas educativas para un futuro digital sostenible.</p>
+      <button>Más información</button>
+      <div class="oculto">Los voluntarios colaboran en recolección y educación ambiental. ¡Participa!</div>
+    </div>
+
+    <div class="donar">
+      <h3>Apoya nuestra causa</h3>
+      <p>Tu donación ayuda a crear más puntos de recolección.</p>
+      <a href="https://www.paypal.com/donate" target="_blank" class="btn">Donar Ahora</a>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form action="mailto:ecocloud.campania@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo electrónico" required>
+      <textarea name="mensaje" placeholder="Tu mensaje..."></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 EcoCloud | Sostenibilidad Digital Global <br>
+    <a href="mailto:ecocloud.campania@gmail.com">ecocloud.campania@gmail.com</a>
+  </footer>
+
+  <script>
+    document.querySelectorAll("button").forEach(btn=>{
+      btn.onclick=()=>btn.nextElementSibling.classList.toggle("mostrar");
+    });
+  </script>
+</body>
+</html>
